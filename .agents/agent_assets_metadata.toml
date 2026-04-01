@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "JwjNoTqPdEw26BuCxa3Jt"
+uri = "file://artifacts/memory-book/assets/images/icon.png"
+type = "image"
+title = "memory book icon"
+
+[[generated]]
+id = "5ROzFSc_X2ItIEoLrk8w6"
+uri = "file://artifacts/memory-book/assets/images/cover.png"
+type = "image"
+title = "memory book cover"
+
+[[generated]]
+id = "pyjjVfDjbPwEz0VT3Eqkd"
+uri = "file://artifacts/memory-book/assets/images/memory1.png"
+type = "image"
+title = "magical forest memory"
+
+[[generated]]
+id = "G3stm8mS2tiT70FwrUwb5"
+uri = "file://artifacts/memory-book/assets/images/memory2.png"
+type = "image"
+title = "hands touching memory"
+
+[[generated]]
+id = "in6-3eeLo1HDEXoEvv9X9"
+uri = "file://artifacts/memory-book/assets/images/memory3.png"
+type = "image"
+title = "starry night memory"

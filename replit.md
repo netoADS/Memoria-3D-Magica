@@ -1,5 +1,24 @@
 # Workspace
 
+## Artifacts
+
+### `artifacts/memory-book` — Livro de Memórias (Expo mobile app)
+
+Interactive 3D-style memory book mobile app inspired by Trolls' magical aesthetic.
+
+- **Theme**: Dark background (#0a0010) with purple/violet tones
+- **Features**:
+  - Animated book with trapezoid-shaped pages and image memories
+  - Heart particle animation at top
+  - Swipe/button navigation between 4 memory pages
+  - Typewriter effect personal message
+  - Days-together counter (since January 4th, 2025)
+  - Background twinkling star animation
+- **Tech**: Expo Router, React Native Reanimated, PanResponder gestures, AsyncStorage
+- **Assets**: AI-generated images in `assets/images/`
+
+
+
 ## Overview
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
