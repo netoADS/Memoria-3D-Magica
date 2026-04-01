@@ -1,5 +1,5 @@
 import { DayCounter } from "@/components/DayCounter";
-import { HeartCanvas } from "@/components/HeartCanvas";
+import { HeartParticles } from "@/components/HeartParticles";
 import { MemoryBook } from "@/components/MemoryBook";
 import { TypewriterMessage } from "@/components/TypewriterMessage";
 import { BackgroundStars } from "@/components/BackgroundStars";
@@ -73,7 +73,8 @@ export default function HomeScreen() {
         </Animated.View>
 
         <View style={styles.particleSection}>
-          <HeartCanvas />
+          <HeartParticles />
+          <View style={{ height: 180 }} />
         </View>
 
         <MemoryBook />
